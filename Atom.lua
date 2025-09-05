@@ -1345,6 +1345,6 @@ function Library:new()
 end
 
 print("[+] Loaded UI.")
-info("[?] Credits to the owner of this source(UI), i just uploaded it on github(idk who the owner is)")
+print("[?] Credits to the owner of this source(UI), i just uploaded it on github(idk who the owner is)")
 
 return Library
